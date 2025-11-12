@@ -1,3 +1,7 @@
 <footer class="site-footer">
-    <p>&copy;<?php echo date('Y');?><?php bloginfo('name'); ?>TRIM I IDS RTHE BES5T</p>
+    <p>&copy;<?php echo date('Y');?><?php bloginfo('name'); ?> ALL RIGHTS RESERVED</p>
+    <p><a href="#top" class="back-to-top">Back To Top</a></p>
 </footer>
+<?php wp_footer(); ?>
+</body>
+</html>
