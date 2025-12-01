@@ -6,17 +6,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Front-Page</title>
 </head>
 <body>
     <main>
-<section class="hero">
+        <section class="krejt">
+<section class="sdi">
 
-<img src="<?php echo esc_url(get_theme_file_uri('images/images.jpg')) ?>" alt="">
+<li>
+<img src="<?php echo esc_url(get_theme_file_uri('images/2.png')) ?>" alt="">
+</li>
 
 </section>
 
-<section class="features">
+<section class="kodiri">
     <br>
     <h2 id="heading">Why choose us?</h2>
 
@@ -24,33 +27,45 @@
 
     <li>
 
-    <img src="<?php echo esc_url(get_theme_file_uri('images/image2.jpg')) ?>" alt="">
-    <span>Project based learning</span>
+    <img src="<?php echo esc_url(get_theme_file_uri('images/1.jpg')) ?>" alt="">
+    <span>Learn to be a programmer</span>
     </li>
 
      <li>
 
     <img src="<?php echo esc_url(get_theme_file_uri('images/settings.jpg')) ?>" alt="">
-    <span>Feature ready digital skills</span>
+    <span>Advance digital skills</span>
     </li>
 
      <li>
 
     <img src="<?php echo esc_url(get_theme_file_uri('images/user.jpg')) ?>" alt="">
-    <span>online or in person</span>
+    <span>Options:Physical or Online</span>
     </li>
 
      <li>
 
     <img src="<?php echo esc_url(get_theme_file_uri('images/website.jpg')) ?>" alt="">
-    <span>instructors who inspire</span>
+    <span>Great instructors who give motivation</span>
     </li>
+    
+    
+   
+
+      
 
 </section>
+<section class="again">
 
-<section class="section-pad">
-    <h2 id="curricula-heading">curriculum by age</h2>
-</section>
+     <li>
+
+    <img src="<?php echo esc_url(get_theme_file_uri('images/3.jpg')) ?>" alt="">
+    </li>
+    </section>
+  
+
+
+
 
     </main>
     

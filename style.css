@@ -140,8 +140,8 @@ Tags: cool, blue, mobile ready, school, digital
   }
 }
 
-.hero{
-  background-color: #06206a;
+.sdi{
+  background-color: #86bbf7;
   color: #ffffff;
   text-align: center;
   padding: 50px 20px;
@@ -158,31 +158,41 @@ Tags: cool, blue, mobile ready, school, digital
 }
 
 .features ul{
-  list-style: none;
-  margin: 0;
-  padding: 0;
-
+  flex-direction: row;
+  margin: 10px;
+  padding: 50px;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  gap: 10px;                 /* space between cards */
+ flex-direction: row;
+  justify-content:center;
+  gap: 20px;                 /* space between cards */
 }
 
+.krejt{
+  background-color: #86bbf7;
+}
+
+.again{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
 /* Each card */
-.features li{
+.kodiri li{
   width: 250px;
-  height: 40px;
+  height: 60px;
   display: flex;             /* put image and text on one line */
   align-items: center;
   gap: 10px;
+  flex-direction: row;
 
   background-color: #06206a;
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: 30px;
+  margin: 30px;
 }
 
 /* The images */
-.features li img{
+.kodiri li img{
   width: 32px;
   height: 32px;
   object-fit: contain;       /* keep original proportions */
@@ -190,13 +200,16 @@ Tags: cool, blue, mobile ready, school, digital
 }
 
 /* Optional: text styling inside the li (if you wrap text in <span>) */
-.features li span{
+.kodiri li span{
   color: white;;
   font-weight: 600;
+  margin:10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 
 /* Subtle hover */
-.features li:hover{
+.kodiri li:hover{
   filter: brightness(1.02);
   box-shadow: 0 2px 10px rgba(0,0,0,.08);
   transition: .2s ease;
@@ -207,7 +220,7 @@ Tags: cool, blue, mobile ready, school, digital
   .features li img{ width: 36px; height: 36px; }
   .hero {
     position: relative;
-    background-color: #06206a;
+    background-color: #0e43d3;
     color: #ffffff;
     text-align: center;
     padding: 50px 20px;
