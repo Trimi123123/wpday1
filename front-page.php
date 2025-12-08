@@ -55,13 +55,7 @@
       
 
 </section>
-<section class="again">
 
-     <li>
-
-    <img src="<?php echo esc_url(get_theme_file_uri('images/3.jpg')) ?>" alt="">
-    </li>
-    </section>
   
 
 

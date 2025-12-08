@@ -171,11 +171,7 @@ Tags: cool, blue, mobile ready, school, digital
   background-color: #86bbf7;
 }
 
-.again{
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-}
+
 /* Each card */
 .kodiri li{
   width: 250px;
